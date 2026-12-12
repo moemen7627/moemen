@@ -1,5 +1,56 @@
+
+<!DOCTYPE html>
 <html>
-<title>Login Site</title>
-<body style="font-size: 50px; text-align: center;">
-<body>Welcome To Khalouaoui Moemen Website</body>
+<head>
+    <title>Login Site</title>
+    <style>
+        body {
+            font-size: 50px;
+            text-align: center;
+            background: linear-gradient(135deg, #001f4d, #007bff, #00c6ff);
+            background-size: 300% 300%;
+            animation: blueMove 6s ease infinite;
+        }
+
+        @keyframes blueMove {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .welcome {
+            font-weight: bold;
+            background: linear-gradient(
+                90deg,
+                #00c6ff,
+                #ffffff,
+                #007bff,
+                #00c6ff
+            );
+            background-size: 300% auto;
+            color: transparent;
+            background-clip: text;
+            -webkit-background-clip: text;
+            animation: textMove 4s linear infinite;
+        }
+
+        @keyframes textMove {
+            to {
+                background-position: 300% center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="welcome">
+        Welcome To Khalouaoui Moemen Website
+    </h1>
+</body>
 </html>
